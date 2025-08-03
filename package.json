@@ -1,0 +1,12 @@
+{
+  "name": "node_markov",
+  "version": "1.0.0",
+  "description": "Node markov exercise",
+  "license": "MIT",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  }
+}
